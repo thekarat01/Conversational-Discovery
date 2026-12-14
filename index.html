@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Netflix Guide · Capstone Prototype</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="guide.css">
+  <script type="module" src="guide.mjs"></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <p class="label">INDEPENDENT PRODUCT PROTOTYPE</p>
+      <h1>Netflix <span>Guide</span></h1>
+      <p>Find something to watch in a curated sample of public Netflix titles.</p>
+    </header>
+    <section class="workspace" aria-label="Netflix Guide chat">
+      <aside>
+        <h2>Try asking</h2>
+        <button type="button" class="example">A funny animated family movie under 100 minutes</button>
+        <button type="button" class="example">Indian horror movies with IMDb scores of 7 or higher</button>
+        <button type="button" class="example">A nature documentary series</button>
+        <button type="button" class="example">What’s the rating and runtime of Klaus?</button>
+        <label for="profile">Rating filter</label>
+        <select id="profile">
+          <option value="standard">All ratings in the sample</option>
+          <option value="family">G, PG, and comparable TV ratings only</option>
+        </select>
+        <label class="model-option" for="use-model"><input id="use-model" type="checkbox" aria-describedby="model-hint"> Use Qwen to rank titles</label>
+        <p class="scope" id="model-hint">Optional browser model. First use may download about 786 MB.</p>
+        <p class="scope" id="catalog-scope">Check Netflix for current availability.</p>
+      </aside>
+      <div class="conversation">
+        <div class="statusbar">
+          <p id="model-status" role="status">Catalog search is ready without a model download.</p>
+          <button type="button" class="clear" id="clear">Clear chat</button>
+        </div>
+        <div id="transcript" role="log" aria-label="Conversation" aria-live="polite">
+          <p class="welcome">Tell me the kind of movie or show you’re in the mood for. You can also ask about a title’s runtime or rating.</p>
+        </div>
+        <form id="chat">
+          <label class="visually-hidden" for="question">Viewing request</label>
+          <input id="question" placeholder="What are you in the mood for?" maxlength="500" required>
+          <button type="submit" id="ask">Ask</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+

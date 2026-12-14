@@ -1,0 +1,45 @@
+{
+  "snapshot": "2026-12-13",
+  "edition": "U.S. English editorial sample and Indian cinema expansion",
+  "imdbSnapshot": "2026-12-13",
+  "sources": {
+    "animation": "https://www.netflix.com/tudum/articles/animated-movies",
+    "comedy": "https://www.netflix.com/tudum/articles/comedies-on-netflix",
+    "animals": "https://www.netflix.com/tudum/articles/animal-movies-family",
+    "holiday": "https://www.netflix.com/tudum/features/holiday-movies-2026",
+    "our-planet": "https://www.netflix.com/title/80049832",
+    "life-on-our-planet": "https://www.netflix.com/title/80213846",
+    "bake-squad": "https://www.netflix.com/title/81218438",
+    "school-of-chocolate": "https://www.netflix.com/title/81207686",
+    "availability": "https://help.netflix.com/en/node/125344",
+    "stree": "https://www.netflix.com/in/title/81113921",
+    "virupaksha": "https://www.netflix.com/in/title/81504461",
+    "baramulla": "https://www.netflix.com/in/title/82127717",
+    "bulbbul": "https://www.netflix.com/in/title/81029150",
+    "shaitaan": "https://www.netflix.com/in/title/81760372",
+    "ghost-stories": "https://www.netflix.com/in/title/81088083"
+  },
+  "titles": [
+    {"id":"wallace","title":"Wallace & Gromit: Vengeance Most Fowl","kind":"movie","minutes":75,"rating":"PG","tags":["animation","family","comedy","mystery"],"summary":"A stop-motion adventure about an inventor, his dog, and a gardening robot that develops a mind of its own.","source":"animation"},
+    {"id":"orion","title":"Orion and the Dark","kind":"movie","minutes":90,"rating":"TV-Y7","tags":["animation","family","fantasy","friendship"],"summary":"A boy confronts his fears on a nighttime adventure with a companion who embodies the dark.","source":"animation"},
+    {"id":"dreams","title":"In Your Dreams","kind":"movie","minutes":91,"rating":"PG","tags":["animation","family","fantasy","adventure"],"summary":"Two siblings search for the Sandman in a fantasy adventure about their family.","source":"animation"},
+    {"id":"willoughbys","title":"The Willoughbys","kind":"movie","minutes":92,"rating":"PG","tags":["animation","family","comedy","dark humor"],"summary":"Four siblings hatch an elaborate plan to send their neglectful parents on vacation.","source":"animation"},
+    {"id":"vivo","title":"Vivo","kind":"movie","minutes":95,"rating":"PG","tags":["animation","family","musical","adventure","animals"],"summary":"A music-loving kinkajou sets out to deliver a song for a friend.","source":"animals"},
+    {"id":"that-christmas","title":"That Christmas","kind":"movie","minutes":96,"rating":"PG","tags":["animation","family","holiday","comedy"],"summary":"A snowstorm upends Christmas in a seaside town and brings several families' stories together.","source":"holiday"},
+    {"id":"klaus","title":"Klaus","kind":"movie","minutes":98,"rating":"PG","tags":["animation","family","holiday","friendship"],"summary":"A young postal worker and a reclusive toymaker strike up an unlikely friendship in a feuding island town.","source":"animation"},
+    {"id":"thelma","title":"Thelma the Unicorn","kind":"movie","minutes":98,"rating":"PG","tags":["animation","family","musical","comedy","animals"],"summary":"A pony with dreams of stardom becomes an overnight sensation after a glittery transformation.","source":"animals"},
+    {"id":"leo","title":"Leo","kind":"movie","minutes":106,"rating":"PG","tags":["animation","family","musical","comedy","animals"],"summary":"An aging classroom pet gives advice to a group of fifth graders in this animated musical comedy.","source":"comedy"},
+    {"id":"mitchells","title":"The Mitchells vs. The Machines","kind":"movie","minutes":109,"rating":"PG","tags":["animation","family","comedy","adventure","robots"],"summary":"A family road trip takes a turn when a robot uprising leaves the Mitchells fighting to save humanity.","source":"comedy"},
+    {"id":"our-planet","title":"Our Planet","kind":"series","minutes":null,"rating":"TV-PG","tags":["nature","documentary","wildlife","animals","climate"],"summary":"A nature documentary series about wildlife and how changes in climate affect life on Earth.","source":"our-planet"},
+    {"id":"life-on-our-planet","title":"Life on Our Planet","kind":"series","minutes":null,"rating":"TV-PG","tags":["nature","documentary","wildlife","animals","evolution","dinosaurs"],"summary":"A documentary series tracing the evolution and survival of life on Earth over billions of years.","source":"life-on-our-planet"},
+    {"id":"bake-squad","title":"Bake Squad","kind":"series","minutes":null,"rating":"TV-PG","tags":["baking","competition","food","reality","family"],"summary":"Expert bakers compete to create ambitious desserts for clients celebrating special occasions.","source":"bake-squad"},
+    {"id":"school-of-chocolate","title":"School of Chocolate","kind":"series","minutes":null,"rating":"TV-PG","tags":["baking","competition","food","reality","chocolate"],"summary":"Pastry and chocolate professionals work on elaborate creations under chocolatier Amaury Guichon.","source":"school-of-chocolate"},
+    {"id":"stree","title":"Stree","year":2018,"kind":"movie","minutes":128,"rating":"U/A 13+","ratingMarket":"India","country":"India","originalLanguage":"Hindi","imdbScore":7.5,"imdbUrl":"https://www.imdb.com/title/tt8108202/","tags":["horror","comedy","supernatural","folklore"],"summary":"A small-town tailor dismisses stories of a spirit that abducts men until he begins to suspect someone he knows.","source":"stree"},
+    {"id":"virupaksha","title":"Virupaksha","year":2023,"kind":"movie","minutes":145,"rating":"U/A 16+","ratingMarket":"India","country":"India","originalLanguage":"Telugu","imdbScore":7.2,"imdbUrl":"https://www.imdb.com/title/tt24059780/","tags":["horror","mystery","thriller","supernatural"],"summary":"A visitor tries to uncover what is behind a series of unexplained deaths in his ancestral village.","source":"virupaksha"},
+    {"id":"baramulla","title":"Baramulla","year":2025,"kind":"movie","minutes":120,"rating":"U/A 16+","ratingMarket":"India","country":"India","originalLanguage":"Hindi","imdbScore":7.0,"imdbUrl":"https://www.imdb.com/title/tt29247040/","tags":["horror","mystery","thriller","supernatural"],"summary":"A police officer investigating missing children confronts unexplained events that put his family at risk.","source":"baramulla"},
+    {"id":"bulbbul","title":"Bulbbul","year":2020,"kind":"movie","minutes":94,"rating":"U/A 16+","ratingMarket":"India","country":"India","originalLanguage":"Hindi","imdbScore":6.6,"imdbUrl":"https://www.imdb.com/title/tt12393526/","tags":["horror","supernatural","folklore","period"],"summary":"A woman with a painful past oversees her household as a series of mysterious deaths unsettles her village.","source":"bulbbul"},
+    {"id":"shaitaan","title":"Shaitaan","year":2024,"kind":"movie","minutes":132,"rating":"U/A 16+","ratingMarket":"India","country":"India","originalLanguage":"Hindi","imdbScore":6.5,"imdbUrl":"https://www.imdb.com/title/tt27744786/","tags":["horror","thriller","supernatural","possession"],"summary":"A family’s getaway takes a frightening turn when a stranger appears to take control of their teenage daughter.","source":"shaitaan"},
+    {"id":"ghost-stories","title":"Ghost Stories","year":2020,"kind":"movie","minutes":144,"rating":"U/A 16+","ratingMarket":"India","country":"India","originalLanguage":"Hindi","imdbScore":4.5,"imdbUrl":"https://www.imdb.com/title/tt10230404/","tags":["horror","anthology","supernatural","thriller"],"summary":"Four Indian directors each contribute a short tale to this horror anthology.","source":"ghost-stories"}
+  ]
+}
+
