@@ -40,7 +40,12 @@ function pick(question, records) {
   worker ??= new Worker('./model.mjs', {type:'module'});
   const id = ++requestId;
   return new Promise((resolve, reject) => {
-    const timeout = setTimeout(() => failed(new Error('Model download or inference timed out')), 300000);
+    let timeout;
+    let lastProgress = -1;
+    function resetTimeout() {
+      clearTimeout(timeout);
+      timeout = setTimeout(() => failed(new Error('Model download or inference timed out')), 300000);
+    }
     function close() {
       clearTimeout(timeout);
       worker.removeEventListener('message', received);
@@ -55,6 +60,10 @@ function pick(question, records) {
     function received({data}) {
       if (data.id !== id) return;
       if (Number.isFinite(data.progress)) {
+        if (data.progress > lastProgress) {
+          lastProgress = data.progress;
+          resetTimeout();
+        }
         status.textContent = `Downloading Qwen for browser inference: ${Math.floor(data.progress)}%.`;
         if (data.progress >= 100) status.textContent = 'Initializing Qwen for browser inference.';
         return;
@@ -65,6 +74,7 @@ function pick(question, records) {
     }
     worker.addEventListener('message', received);
     worker.addEventListener('error', failed);
+    resetTimeout();
     worker.postMessage({id, question, records});
   });
 }
@@ -140,4 +150,3 @@ clear.addEventListener('click', () => {
   transcript.replaceChildren(make('p','What are you in the mood for?','welcome'));
   questionField.focus();
 });
-
